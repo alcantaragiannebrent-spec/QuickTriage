@@ -79,7 +79,7 @@
 
   var CONTEXT_LABELS = {
     home: "Choosing an outfit",
-    shop: "Shopping for used clothes"
+    shop: "Ukay-ukay"
   };
 
   /* ======================================================================
@@ -125,8 +125,8 @@
     verdictTitle: $("qt-verdict-title"),
     verdictSub: $("qt-verdict-sub"),
     report: $("qt-report"),
-    recommendation: $("qt-recommendation"),
-    recommendationText: $("qt-recommendation-text"),
+    
+    
     checkAnother: $("qt-check-another"),
     seeSummary: $("qt-see-summary"),
     statApproved: $("qt-stat-approved"),
@@ -307,9 +307,9 @@
       ? "It passed all three questions."
       : "It did not pass all three questions. Check the notes below.";
 
-    els.recommendation.classList.remove("qt-recommendation-pass", "qt-recommendation-skip");
-    els.recommendation.classList.add(passed ? "qt-recommendation-pass" : "qt-recommendation-skip");
-    els.recommendationText.textContent = getVerdictRecommendation(failedQuestions);
+
+
+
 
     // Per-check report
     els.report.innerHTML = questions.map(function (q, i) {
